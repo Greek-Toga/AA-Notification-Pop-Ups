@@ -1,0 +1,5 @@
+build/
+libs/
+*.keystore
+test/tlibs/
+test/work/
