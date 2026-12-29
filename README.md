@@ -6,7 +6,17 @@ Android Auto shows calls, maps, music and messages from a short list of supporte
 
 AA Notification Pop-Ups closes that gap. It turns each notification on your phone into a message that Android Auto already knows how to show. It pops up on the car's screen, Android Auto can read it aloud, and you can answer it by voice.
 
-<!-- screenshots -->
+<p align="center"><img src="docs/images/hero.png" alt="Android Auto showing a notification pop-up from a doorbell app over the map, with a phone beside it" width="800"></p>
+
+| A new notification pops up in the car | Every notification in Android Auto's list | Reply by voice |
+|---|---|---|
+| <img src="docs/images/car-popup.png" alt="Android Auto heads-up card for a team chat message over the map" width="260"> | <img src="docs/images/car-list.png" alt="Android Auto notification list with a separate card for each notification, each with Play aloud and Reply buttons" width="260"> | <img src="docs/images/car-reply.png" alt="Android Auto voice reply overlay with the spoken reply text" width="260"> |
+
+| The app's setup screen | Choose which apps go to the car | One bundle on the phone |
+|---|---|---|
+| <img src="docs/images/phone-app.png" alt="AA Notification Pop-Ups setup screen, connected, showing six notifications in the car" width="220"> | <img src="docs/images/phone-choose-apps.png" alt="Choose apps screen with a checkbox for each app" width="220"> | <img src="docs/images/phone-shade.png" alt="Phone notification shade with the app's copies bundled as one group" width="220"> |
+
+<sub>Illustrations of the app's screens. Android Auto draws the car screen in its own style, so details can differ by car and Android Auto version.</sub>
 
 ## What it does
 
