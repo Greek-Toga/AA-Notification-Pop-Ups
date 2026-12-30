@@ -2,21 +2,26 @@
 
 Every notification on your phone, on your Android Auto screen.
 
+Works on Android 14 and newer. Built for Android 17 and the current version of Android Auto.
+
+[Download the latest version](https://github.com/Greek-Toga/AA-Notification-Pop-Ups/releases/latest) · [All releases](https://github.com/Greek-Toga/AA-Notification-Pop-Ups/releases) · [What's changed](CHANGELOG.md)
+
 Android Auto shows calls, maps, music and messages from a short list of supported chat apps. Everything else stays on the phone. The doorbell camera, the bank alert, the package that just landed on the porch, the reply to your post: none of it reaches the dashboard. So the phone lights up in the cupholder, and you either ignore it or pick it up.
 
 AA Notification Pop-Ups closes that gap. It turns each notification on your phone into a message that Android Auto already knows how to show. It pops up on the car's screen, Android Auto can read it aloud, and you can answer it by voice.
 
+## Pictures
+
 <p align="center"><img src="docs/images/hero.png" alt="Android Auto showing a notification pop-up from a doorbell app over the map, with a phone beside it" width="800"></p>
 
-| A new notification pops up in the car | Every notification in Android Auto's list | Reply by voice |
-|---|---|---|
-| <img src="docs/images/car-popup.png" alt="Android Auto heads-up card for a team chat message over the map" width="260"> | <img src="docs/images/car-list.png" alt="Android Auto notification list with a separate card for each notification, each with Play aloud and Reply buttons" width="260"> | <img src="docs/images/car-reply.png" alt="Android Auto voice reply overlay with the spoken reply text" width="260"> |
+| | | |
+|:-:|:-:|:-:|
+| <img src="docs/images/car-popup.png" width="230" alt="Android Auto heads-up card for a team chat message over the map"> | <img src="docs/images/car-list.png" width="230" alt="Android Auto notification list with a separate card for each notification, each with Play aloud and Reply buttons"> | <img src="docs/images/car-voice.png" width="230" alt="Android Auto voice reply overlay with the spoken reply text"> |
+| A new notification pops up<br>in the car | Every notification in<br>Android Auto's list | Replying by voice |
 
-| The app's setup screen | Choose which apps go to the car | One bundle on the phone |
-|---|---|---|
-| <img src="docs/images/phone-app.png" alt="AA Notification Pop-Ups setup screen, connected, showing six notifications in the car" width="220"> | <img src="docs/images/phone-choose-apps.png" alt="Choose apps screen with a checkbox for each app" width="220"> | <img src="docs/images/phone-shade.png" alt="Phone notification shade with the app's copies bundled as one group" width="220"> |
+<p align="center"><img src="docs/images/phone-setup.png" width="413" alt="AA Notification Pop-Ups setup screen, connected, showing six notifications in the car">&nbsp;&nbsp;<img src="docs/images/phone-choose-apps.png" width="149" alt="Choose apps screen with a checkbox for each app">&nbsp;&nbsp;<img src="docs/images/phone-shade.png" width="207" alt="Phone notification shade with the app's copies bundled as one group"><br>On the phone: the setup screen, choosing which apps go to the car, and one bundle for the copies</p>
 
-<sub>Illustrations of the app's screens. Android Auto draws the car screen in its own style, so details can differ by car and Android Auto version.</sub>
+These pictures are drawings of the app made for this page. The apps, people and messages in them are made up. Android Auto draws the car screen in its own style, so details can differ by car and Android Auto version.
 
 ## What it does
 
@@ -45,10 +50,6 @@ That choice is why it works with a sideloaded APK and why the car screen looks n
 - Anyone with a smart doorbell, security camera or smart home system that sends alerts.
 - Anyone whose main chat app has no Android Auto support yet.
 
-## Driving safety
-
-Android Auto stays in charge of the car screen. It decides how much text a card shows while the car is moving. Cards expand when you stop and shrink when you pull away, and no app can change that. It also decides how long a pop-up stays up and what you can touch. Use Play and voice replies rather than reading long messages on the move.
-
 ## Requirements
 
 - Android 14 or newer. Built for Android 17 and the current version of Android Auto.
@@ -59,7 +60,7 @@ Android Auto stays in charge of the car screen. It decides how much text a card 
 
 Before you start, disconnect from the car.
 
-1. On your phone, download [`AANotificationPopUps-2.2.apk`](https://github.com/Greek-Toga/AA-Notification-Pop-Ups/releases/download/v2.2/AANotificationPopUps-2.2.apk) from the [Releases](https://github.com/Greek-Toga/AA-Notification-Pop-Ups/releases) page, open it and tap Install. Android may first ask you to allow installs from your browser or Files app; allow it. If Play Protect warns about an unknown app, choose to install anyway.
+1. On your phone, download the APK from the [latest release](https://github.com/Greek-Toga/AA-Notification-Pop-Ups/releases/latest), open it and tap Install. Android may first ask you to allow installs from your browser or Files app; allow it. If Play Protect warns about an unknown app, choose to install anyway.
 2. Open AA Notification Pop-Ups. If the notification access switch is greyed out, tap "Open App info", tap the ⋮ menu in the top right, choose "Allow restricted settings" and confirm.
 3. Tap "Open notification access" and turn it on.
 4. Tap "Allow notifications" and allow them.
@@ -70,15 +71,21 @@ Before you start, disconnect from the car.
 
 There's no AA Notification Pop-Ups icon on the car screen. The app works in the background, and your notifications show up in Android Auto's own pop-ups and notification list.
 
-To update later, install the newer APK over the old one. Your settings stay.
+### Updating
 
-## Things to know
+Install the newer APK over the old one. Your settings stay.
+
+## Good to know
 
 - Android Auto draws the cards in its own style: its fonts, its colors, one line per message while you drive.
 - While you're connected, the copies also show on your phone, bundled as one group. They can't be hidden there, because Android Auto only shows what's in the phone's notification list.
 - The car gets the newest 40 notifications at most.
 - Android Auto updates sometimes switch Unknown sources off. If messages stop showing, check that first.
 - If an app quietly changes a notification without alerting, the car keeps the earlier words. That stops the car's list from redrawing every few seconds.
+
+### Driving safety
+
+Android Auto stays in charge of the car screen. It decides how much text a card shows while the car is moving. Cards expand when you stop and shrink when you pull away, and no app can change that. It also decides how long a pop-up stays up and what you can touch. Use Play and voice replies rather than reading long messages on the move.
 
 ## Privacy
 
@@ -102,6 +109,13 @@ On the first build, `tools/resolve.py` downloads AndroidX Core (`androidx.core:c
 - `CarMessage` builds each message: a MessagingStyle notification with a Reply action and an invisible Mark-as-read action, which is what Android Auto requires before it shows a message. All copies share one group with a quiet summary, so the phone shows a single status bar icon.
 - `CarActionReceiver` takes Reply, Mark as read and dismiss back from Android Auto and passes them to the original notification.
 
-See [CHANGELOG.md](CHANGELOG.md) for what changed in each version.
+## My other apps
+
+- [Notification Shade Widget](https://github.com/Greek-Toga/Notification-Shade-Widget): your notification shade on your phone's home screen.
+- [AA Notification Shade](https://github.com/Greek-Toga/AA-Notification-Shade): your notification shade as large, full cards on the Android Auto screen.
+
+## Credits
+
+- AndroidX Core by Google (Apache-2.0).
 
 AA Notification Pop-Ups is an independent project and isn't affiliated with or endorsed by Google. Android and Android Auto are trademarks of Google LLC.

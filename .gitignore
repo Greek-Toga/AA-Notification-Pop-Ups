@@ -1,5 +1,6 @@
 build/
 libs/
 *.keystore
+*.jks
 test/tlibs/
 test/work/
