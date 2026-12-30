@@ -59,7 +59,7 @@ Android Auto stays in charge of the car screen. It decides how much text a card 
 
 Before you start, disconnect from the car.
 
-1. On your phone, download [`AANotificationPopUps-2.2.apk`](https://github.com/Greek-Toga/AA-Notification-Pop-Ups/raw/main/releases/AANotificationPopUps-2.2.apk), open it and tap Install. Android may first ask you to allow installs from your browser or Files app; allow it. If Play Protect warns about an unknown app, choose to install anyway.
+1. On your phone, download [`AANotificationPopUps-2.2.apk`](https://github.com/Greek-Toga/AA-Notification-Pop-Ups/releases/download/v2.2/AANotificationPopUps-2.2.apk) from the [Releases](https://github.com/Greek-Toga/AA-Notification-Pop-Ups/releases) page, open it and tap Install. Android may first ask you to allow installs from your browser or Files app; allow it. If Play Protect warns about an unknown app, choose to install anyway.
 2. Open AA Notification Pop-Ups. If the notification access switch is greyed out, tap "Open App info", tap the ⋮ menu in the top right, choose "Allow restricted settings" and confirm.
 3. Tap "Open notification access" and turn it on.
 4. Tap "Allow notifications" and allow them.
